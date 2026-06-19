@@ -1,0 +1,15 @@
+# Render.com Blueprint — deploy with one click after connecting your repo.
+services:
+  - type: web
+    name: rezervo-appointment-system
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 20.19.5
+      - key: JWT_SECRET
+        generateValue: true   # Render generates a strong random secret
+      - key: AUTO_SEED
+        value: "true"

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>رزرو | Rezervo — سامانه نوبت‌دهی آنلاین</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⏰</text></svg>">
+</head>
+<body>
+  <div id="header"></div>
+  <main><div id="view"></div></main>
+  <footer>© 2024 Rezervo — <span class="muted">Multi-service appointment platform</span></footer>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modal-overlay" onclick="if(event.target===this)closeModal()">
+    <div class="glass modal" style="position:relative"></div>
+  </div>
+
+  <!-- Toasts -->
+  <div id="toasts"></div>
+
+  <!-- Scripts (order matters: deps before app) -->
+  <script src="/js/i18n.js"></script>
+  <script src="/js/jalali.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/pages.js"></script>
+  <script src="/js/panels.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
